@@ -36,7 +36,7 @@ spec:
       storageClassName: "roboshop-ebs" 
       resources: 
         requests: 
-          storade: 2Gi
+          storage: 2Gi
 
 
 
