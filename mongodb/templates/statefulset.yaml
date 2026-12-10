@@ -1,0 +1,44 @@
+apiVersion: apps/v1 
+kind: StatefulSet 
+metadata: 
+  name: mongodb
+  namespace: roboshop 
+  labels: 
+    component: mongodb 
+    project: roboshop 
+    tier: database 
+spec: 
+  replicas: 2 
+  serviceName: mongodb-headless 
+  selector: 
+    matchLabels: 
+      component: mongodb 
+      project: roboshop 
+      tier: database 
+  template:
+    metadata: 
+      labels: 
+        component: mongodb 
+        project: roboshop 
+        tier: database 
+    spec: 
+      containers: 
+      - name: mongodb 
+        image: khizar111/mongodb:v1 
+        volumeMounts: 
+        - name: mongodb-data
+          monutPath: /data/db 
+  columeClaimTemplates: 
+  - metadata:
+      name: mongodb-data 
+    spec: 
+      accessModes: ["ReadWriteOnce"] 
+      storageClassName: "roboshop-ebs" 
+      resources: 
+        requests: 
+          storade: 2Gi
+
+
+
+
+
