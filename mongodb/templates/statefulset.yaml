@@ -28,7 +28,7 @@ spec:
         volumeMounts: 
         - name: mongodb-data
           monutPath: /data/db 
-  columeClaimTemplates: 
+  volumeClaimTemplates: 
   - metadata:
       name: mongodb-data 
     spec: 
