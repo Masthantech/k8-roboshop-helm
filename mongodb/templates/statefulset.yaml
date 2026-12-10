@@ -27,7 +27,7 @@ spec:
         image: khizar111/mongodb:v1 
         volumeMounts: 
         - name: mongodb-data
-          monutPath: /data/db 
+          mountPath: /data/db 
   volumeClaimTemplates: 
   - metadata:
       name: mongodb-data 
