@@ -1,0 +1,9 @@
+deployment: 
+  imageURl: khizar111/catalogue
+  imageversion: v1 
+
+horizontalpodautoscalar: 
+  maxReplicas: 10
+  maxUtilization: 10 
+  
+    
