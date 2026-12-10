@@ -24,7 +24,7 @@ spec:
     spec: 
       containers: 
       - name: mongodb 
-        image: "{{ .Values.statefulset.imageURL }}:{{ .Values.statefulset.imageversion }}"
+        image: khizar111/mongodb:v1
         volumeMounts: 
         - name: mongodb-data
           mountPath: /data/db 
