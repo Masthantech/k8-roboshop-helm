@@ -1,8 +1,7 @@
-deployment: 
-  imageURl: khizar111/catalogue
-  imageversion: v1 
-
-hpa: 
+deployment:
+  imageURL: khizar111/catalogue
+  imageVersion: v1
+hpa:
   maxReplicas: 10
-  utilization: 10 
+  utilisation: 75
 
