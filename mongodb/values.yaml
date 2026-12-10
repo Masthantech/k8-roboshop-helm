@@ -1,0 +1,3 @@
+statefulset: 
+  imageURl: khizar111/mongodb 
+  imageversion: v1 
