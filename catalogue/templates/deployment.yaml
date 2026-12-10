@@ -23,7 +23,7 @@ spec:
     spec: 
       containers: 
       - name: catalogue 
-        image: "{{ .Values.deployment.imageURL }}:{{ .Values.deployment.imageversion }}"
+        image: "{{ .Values.deployment.imageURL }}:{{ .Values.deployment.imageVersion }}"
         envFrom: 
         - configMapRef:
             name: catalogue  
