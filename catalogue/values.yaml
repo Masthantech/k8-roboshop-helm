@@ -3,5 +3,5 @@ deployment:
   imageVersion: v1
 hpa:
   maxReplicas: 10
-  utilisation: 75
+  utilization: 30
 
